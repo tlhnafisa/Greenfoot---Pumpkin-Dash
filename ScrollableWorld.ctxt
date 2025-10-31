@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=ScrollableWorld
+comment1.params=dx
+comment1.target=void\ scrollWorld(int)
+comment2.params=
+comment2.target=int\ getScrollX()
+comment3.params=
+comment3.target=int\ getScore()
+comment4.params=score
+comment4.target=void\ setScore(int)
+comment5.params=points
+comment5.target=void\ addScore(int)
+comment6.params=
+comment6.target=void\ nextStage()
+comment7.params=
+comment7.target=int\ getVirtualWidth()
+comment8.params=
+comment8.target=int\ getWidth()
+numComments=9

@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=bg2
+comment1.params=prevScore
+comment1.target=bg2(int)
+comment10.params=
+comment10.target=void\ nextStage()
+comment11.params=x
+comment11.target=void\ addObstacleAt(int)
+comment12.params=existingJack
+comment12.target=void\ addExistingJack(Jack)
+comment2.params=
+comment2.target=void\ setupStage()
+comment3.params=
+comment3.target=void\ act()
+comment4.params=dx
+comment4.target=void\ scrollWorld(int)
+comment5.params=points
+comment5.target=void\ addScore(int)
+comment6.params=
+comment6.target=int\ getScore()
+comment7.params=score
+comment7.target=void\ setScore(int)
+comment8.params=
+comment8.target=int\ getScrollX()
+comment9.params=
+comment9.target=int\ getVirtualWidth()
+numComments=13
